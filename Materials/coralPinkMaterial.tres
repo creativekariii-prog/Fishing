@@ -1,0 +1,50 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://74y6yh1wwfuy"]
+
+[sub_resource type="Gradient" id="Gradient_cjst4"]
+offsets = PackedFloat32Array(0.052238807, 0.3619403, 1)
+colors = PackedColorArray(1, 0.33333334, 0.5568628, 1, 0.7953875, 6.2569975e-06, 0.3966837, 1, 1, 0.6431373, 0.7490196, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_iyloc"]
+gradient = SubResource("Gradient_cjst4")
+fill_from = Vector2(0.0025252525, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_txf3w"]
+noise_type = 0
+frequency = 0.0153
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_obhle"]
+noise = SubResource("FastNoiseLite_txf3w")
+as_normal_map = true
+bump_strength = 12.8
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_cjst4"]
+noise_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_iyloc"]
+noise = SubResource("FastNoiseLite_cjst4")
+as_normal_map = true
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_56fgc"]
+noise_type = 2
+frequency = 0.0563
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_qv1hq"]
+noise = SubResource("FastNoiseLite_56fgc")
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 0.41568628, 0.65882355, 1)
+roughness_texture = SubResource("NoiseTexture2D_qv1hq")
+emission = Color(0.8627451, 1, 1, 1)
+emission_energy_multiplier = 6.12
+normal_texture = SubResource("NoiseTexture2D_iyloc")
+rim_tint = 0.6
+detail_enabled = true
+detail_mask = SubResource("NoiseTexture2D_obhle")
+detail_albedo = SubResource("GradientTexture2D_iyloc")
+uv1_triplanar_sharpness = 4.6875014
+uv1_world_triplanar = true
+grow_amount = 3.516
+proximity_fade_distance = 0.01
+stencil_flags = 2
+stencil_color = Color(0.24313726, 0.11372549, 0.09411765, 1)

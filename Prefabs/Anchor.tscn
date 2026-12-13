@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://t37nrgv8gqr0"]
+
+[ext_resource type="ArrayMesh" uid="uid://ipfm3opawpgj" path="res://anchor.obj.obj" id="1_h1d08"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ra8nm"]
+albedo_color = Color(1, 0.7490196, 0.0627451, 1)
+metallic = 1.0
+metallic_specular = 0.0
+roughness = 0.31
+anisotropy_enabled = true
+anisotropy = -0.23
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kuwsd"]
+size = Vector3(5.556335, 0.728204, 8.0311775)
+
+[node name="Node3D" type="RigidBody3D" unique_id=1745627953]
+
+[node name="Anchor_obj" type="MeshInstance3D" parent="." unique_id=173330967]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.050457835, 1.1920929e-07, -0.13306785)
+mesh = ExtResource("1_h1d08")
+surface_material_override/0 = SubResource("StandardMaterial3D_ra8nm")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1534602401]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.05075295, 0.114905715, -0.1332769)
+shape = SubResource("BoxShape3D_kuwsd")

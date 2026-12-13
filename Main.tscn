@@ -1,0 +1,565 @@
+[gd_scene format=3 uid="uid://v2o4tt3ndt1n"]
+
+[ext_resource type="PackedScene" uid="uid://07k3lmqnntq3" path="res://Prefabs/ship_medium_2.tscn" id="1_3dxm6"]
+[ext_resource type="Material" uid="uid://c18cm3utc5k27" path="res://Materials/RealisticWaterMaterial.tres" id="1_j4qnp"]
+[ext_resource type="PackedScene" uid="uid://bk01miol54ah" path="res://Pirate Kit/Models/GLB format/cannon.glb" id="1_r0du0"]
+[ext_resource type="PackedScene" uid="uid://clsnr482n2qmv" path="res://Prefabs/Character.tscn" id="3_c6i3y"]
+[ext_resource type="PackedScene" uid="uid://cpcqnwu5g1fw5" path="res://Pirate Kit/Models/GLB format/platform-planks.glb" id="4_c2ibq"]
+[ext_resource type="PackedScene" uid="uid://djn8newv7dbhe" path="res://Pirate Kit/Models/GLB format/chest.glb" id="5_j4qnp"]
+[ext_resource type="PackedScene" uid="uid://d4e7b7g62njvc" path="res://Pirate Kit/Models/GLB format/bottle-large.glb" id="6_fpfj3"]
+[ext_resource type="PackedScene" uid="uid://dvexe8eh5pyyl" path="res://Pirate Kit/Models/GLB format/rocks-c.glb" id="8_c6i3y"]
+[ext_resource type="PackedScene" uid="uid://df88yijde8ai5" path="res://Pirate Kit/Models/GLB format/rocks-b.glb" id="9_c2ibq"]
+[ext_resource type="PackedScene" uid="uid://cjsavtte5sqts" path="res://Rocks.tscn" id="9_j4qnp"]
+[ext_resource type="PackedScene" uid="uid://cfqkkfq8vr8x0" path="res://Pirate Kit/Models/GLB format/rocks-sand-a.glb" id="10_j4qnp"]
+[ext_resource type="PackedScene" uid="uid://ccxayyx24r52i" path="res://Pirate Kit/Models/GLB format/structure-platform-dock-small.glb" id="11_fpfj3"]
+[ext_resource type="PackedScene" uid="uid://c2phl1qeh7poa" path="res://Pirate Kit/Models/GLB format/ship-wreck.glb" id="12_sc1dx"]
+[ext_resource type="PackedScene" uid="uid://dw8h2hm80xabo" path="res://Pirate Kit/Models/GLB format/tool-paddle.glb" id="13_c2ibq"]
+[ext_resource type="PackedScene" uid="uid://j7ixbkj0264g" path="res://Prefabs/Barrel.tscn" id="14_c2ibq"]
+[ext_resource type="PackedScene" uid="uid://cmfgvahovpg8l" path="res://island.tscn" id="16_38apo"]
+[ext_resource type="PackedScene" uid="uid://bx82ojlecglcs" path="res://Pirate Kit/Models/GLB format/patch-sand.glb" id="16_fpfj3"]
+[ext_resource type="PackedScene" uid="uid://ijnsweaj2cx0" path="res://Pirate Kit/Models/GLB format/patch-grass-foliage.glb" id="18_kjvhd"]
+[ext_resource type="PackedScene" uid="uid://bplu5yp6dyflf" path="res://Pirate Kit/Models/GLB format/patch-grass.glb" id="19_40n85"]
+[ext_resource type="PackedScene" uid="uid://calb4i2tsd3ht" path="res://Survival kit/grass-large.glb" id="19_devvj"]
+[ext_resource type="PackedScene" uid="uid://dufgbrhiis5w5" path="res://Pirate Kit/Models/GLB format/grass-patch.glb" id="21_gb15f"]
+[ext_resource type="PackedScene" uid="uid://cr2msyfqfy4pn" path="res://Blocky Characters/Models/GLB format/character-k.glb" id="23_sph85"]
+[ext_resource type="PackedScene" uid="uid://bd8p8ctv0pl2m" path="res://Pirate Kit/Models/GLB format/grass-plant.glb" id="24_o7g6l"]
+[ext_resource type="PackedScene" uid="uid://b3k7dj6pfkii2" path="res://Survival kit/resource-stone-large.glb" id="30_1w2xm"]
+[ext_resource type="PackedScene" uid="uid://0g2l2p010hqc" path="res://Survival kit/tree-log.glb" id="34_v8qla"]
+[ext_resource type="PackedScene" uid="uid://dog4dym6sfxou" path="res://Survival kit/campfire-pit.glb" id="36_y1tbi"]
+[ext_resource type="PackedScene" uid="uid://b7416xtwm5pmd" path="res://Survival kit/rock-flat-grass.glb" id="40_c2s76"]
+[ext_resource type="PackedScene" uid="uid://bm48qciubmhdp" path="res://Survival kit/rock-b.glb" id="45_y1tbi"]
+[ext_resource type="PackedScene" uid="uid://c7vjjdvu4040d" path="res://Character.tscn" id="53_khphd"]
+[ext_resource type="PackedScene" uid="uid://dtpovhiofkgdo" path="res://Survival kit/tent-canvas-half.glb" id="53_yf3a2"]
+[ext_resource type="PackedScene" uid="uid://4l8w1kqotx7n" path="res://Survival kit/tent-canvas.glb" id="54_gdb40"]
+[ext_resource type="PackedScene" uid="uid://bfel783l27nhv" path="res://Survival kit/rock-c.glb" id="55_8h1yq"]
+[ext_resource type="PackedScene" uid="uid://24f8plo706k6" path="res://Survival kit/workbench-anvil.glb" id="56_fykug"]
+[ext_resource type="PackedScene" uid="uid://d3kplanw8hh5t" path="res://Survival kit/patch-grass.glb" id="59_mplfx"]
+[ext_resource type="PackedScene" uid="uid://b4lntle0do8hv" path="res://Survival kit/campfire-stand.glb" id="61_xncey"]
+[ext_resource type="PackedScene" uid="uid://nu5ejbrlb4df" path="res://Survival kit/resource-stone.glb" id="63_nn00d"]
+[ext_resource type="PackedScene" uid="uid://dwcnffjhnxxh1" path="res://Survival kit/rock-sand-a.glb" id="64_oy6xi"]
+[ext_resource type="PackedScene" uid="uid://dw63740q6et72" path="res://Survival kit/resource-planks.glb" id="66_aoymy"]
+[ext_resource type="PackedScene" uid="uid://dxwuth6fdmmhv" path="res://Survival kit/grass.glb" id="67_ytdkf"]
+[ext_resource type="PackedScene" uid="uid://3j436y0ea0j1" path="res://Survival kit/resource-wood.glb" id="69_wnkxs"]
+[ext_resource type="PackedScene" uid="uid://bxw152txmtxet" path="res://Pirate Kit/Models/GLB format/grass.glb" id="75_a43ws"]
+[ext_resource type="PackedScene" uid="uid://cn3qpty5a4s3w" path="res://Survival kit/metal-panel-screws.glb" id="77_8qby0"]
+[ext_resource type="PackedScene" uid="uid://b4m6hbxsmul3o" path="res://Survival kit/tree.glb" id="78_lo0ny"]
+[ext_resource type="PackedScene" uid="uid://cfl8vl7pisnho" path="res://Survival kit/tree-tall.glb" id="79_mitij"]
+[ext_resource type="PackedScene" uid="uid://bbem843ma1x1n" path="res://Survival kit/tree-trunk.glb" id="80_nmx32"]
+[ext_resource type="PackedScene" uid="uid://1oqx4rklhsmy" path="res://Survival kit/metal-panel-screws-narrow.glb" id="81_lo0ny"]
+[ext_resource type="PackedScene" uid="uid://b5rta7mbu6odw" path="res://Prefabs/IslandPrefabs/Grass.tscn" id="82_mitij"]
+[ext_resource type="PackedScene" uid="uid://cht0yciwwlods" path="res://Survival kit/rock-a.glb" id="83_d646h"]
+[ext_resource type="PackedScene" uid="uid://bcxh3fvots0bc" path="res://Survival kit/rock-sand-b.glb" id="84_5y3io"]
+[ext_resource type="PackedScene" uid="uid://urramcb3fui0" path="res://Survival kit/metal-panel-screws-half.glb" id="85_5y3io"]
+[ext_resource type="PackedScene" uid="uid://dm24i72ulx3d4" path="res://Survival kit/tool-pickaxe-upgraded.glb" id="86_1nwvn"]
+[ext_resource type="PackedScene" uid="uid://b2khtav25gwht" path="res://Survival kit/fence-fortified.glb" id="87_dfq0k"]
+[ext_resource type="PackedScene" uid="uid://b5ta7gf48pdjw" path="res://Pirate Kit/Models/GLB format/rocks-sand-b.glb" id="88_sef48"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_flgg4"]
+size = Vector2(400, 400)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_c2ibq"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_teme5"]
+sky_top_color = Color(0.67041624, 0.67698497, 0.6885211, 1)
+sky_horizon_color = Color(0.5850711, 0.60829395, 0.6369791, 1)
+ground_bottom_color = Color(0.30563483, 0.4383571, 0.5152322, 1)
+ground_horizon_color = Color(0.5658545, 0.6431171, 0.6785721, 1)
+ground_curve = 0.020000042
+
+[sub_resource type="Sky" id="Sky_nw33n"]
+sky_material = SubResource("ProceduralSkyMaterial_teme5")
+
+[sub_resource type="Environment" id="Environment_flgg4"]
+background_mode = 2
+sky = SubResource("Sky_nw33n")
+
+[node name="Node3D" type="Node3D" unique_id=1459119598]
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=525368292]
+transform = Transform3D(1, 0, 0, 0, 2.0581067, 0, 0, 0, 1, 0, 0, 0)
+material_override = ExtResource("1_j4qnp")
+mesh = SubResource("PlaneMesh_flgg4")
+
+[node name="Area3D" type="Area3D" parent="Water" unique_id=353068450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5081463, 0)
+gravity_space_override = 1
+gravity_point_center = Vector3(0, 1, 0)
+gravity_direction = Vector3(0, 1, 0)
+gravity = 20.0
+linear_damp_space_override = 2
+linear_damp = 1.8
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Water/Area3D" unique_id=357915485]
+transform = Transform3D(3.4801517, 0, 0, 0, 1, 0, 0, 0, 1, 3.12389, -1.1518602, -10.5998535)
+shape = SubResource("WorldBoundaryShape3D_c2ibq")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=25407484]
+environment = SubResource("Environment_flgg4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1076114258]
+transform = Transform3D(0.052153166, -0.9422676, -0.3307749, 0, -0.33122566, 0.94355166, -0.9986391, -0.049209207, -0.017274467, 0, 0, 0)
+shadow_enabled = true
+
+[node name="ship-medium3" parent="." unique_id=200944024 instance=ExtResource("1_3dxm6")]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -4.739644, -0.63623846, -0.97595334)
+
+[node name="cannon2" parent="ship-medium3" unique_id=188404239 instance=ExtResource("1_r0du0")]
+transform = Transform3D(-3.6426155e-08, 0, 0.83333313, 0, 0.83333313, 0, -0.83333313, 0, -3.6426155e-08, 1.662303, 2.026219, -0.56130254)
+
+[node name="character-p2" parent="ship-medium3" unique_id=7683079 instance=ExtResource("3_c6i3y")]
+transform = Transform3D(1.6666664, 0, 0, 0, 1.6666664, 0, 0, 0, 1.6666664, -1.4442215, 3.5569534, -3.8031354)
+
+[node name="platform-planks2" parent="ship-medium3" unique_id=381586693 instance=ExtResource("4_c2ibq")]
+transform = Transform3D(0.4999999, 0, 0, 0, 0.4999999, 0, 0, 0, 0.4999999, 0.04731083, 2.3016067, -0.74655807)
+
+[node name="chest2" parent="ship-medium3" unique_id=1985316495 instance=ExtResource("5_j4qnp")]
+transform = Transform3D(-0.16690344, 0, -0.47132066, 0, 0.4999999, 0, 0.47132066, 0, -0.16690344, -0.7283497, 2.0987453, 0.50767076)
+
+[node name="bottle-large2" parent="ship-medium3" unique_id=1091084029 instance=ExtResource("6_fpfj3")]
+transform = Transform3D(0.8333332, 0, 0, 0, 0.8333332, 0, 0, 0, 0.8333332, -0.5451269, 2.0234318, -2.113861)
+
+[node name="structure-platform-dock-small2" parent="." unique_id=867705868 instance=ExtResource("11_fpfj3")]
+transform = Transform3D(1, 0, 0, 0, 0.978053, 0.2083562, 0, -0.2083562, 0.978053, 4.787409, -0.95464563, 12.4536915)
+
+[node name="ship-wreck2" parent="." unique_id=314704718 instance=ExtResource("12_sc1dx")]
+transform = Transform3D(0.6900417, 0.72376955, 0, -0.72376955, 0.6900417, 0, 0, 0, 1, -13.328375, -2.4128013, 10.96678)
+
+[node name="rocks-a3" parent="." unique_id=646989878 instance=ExtResource("9_j4qnp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.510067, 0, 11)
+
+[node name="rocks-c2" parent="." unique_id=1870812503 instance=ExtResource("8_c6i3y")]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, -11.651776, -5.9604645e-08, 3.8834255)
+
+[node name="rocks-b2" parent="." unique_id=1146625807 instance=ExtResource("9_c2ibq")]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, -11.772718, -5.9604645e-08, 19.815462)
+
+[node name="rocks-sand-a2" parent="." unique_id=840268054 instance=ExtResource("10_j4qnp")]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 4.6124125, -5.9604645e-07, 25.453394)
+
+[node name="tool-paddle2" parent="." unique_id=988636193 instance=ExtResource("13_c2ibq")]
+transform = Transform3D(1, 0, 0, 0, -0.018856166, 0.9998222, 0, -0.9998222, -0.018856166, 2.4614887, 0, 14.995867)
+
+[node name="barrel2" parent="." unique_id=1685490232 instance=ExtResource("14_c2ibq")]
+transform = Transform3D(1, 0, 0, 0, -0.07819498, -0.9969381, 0, 0.9969381, -0.07819498, -0.43678916, 0.17178297, 8.582805)
+
+[node name="Island" parent="." unique_id=967295884 instance=ExtResource("16_38apo")]
+transform = Transform3D(1, 0, 0, 0, -0.07819498, -0.9969381, 0, 0.9969381, -0.07819498, -0.43678916, 0.17178297, 115.88428)
+
+[node name="Forest Island" type="Node3D" parent="." unique_id=706634988]
+transform = Transform3D(2.7550945, 0, 3.022839, 0, 4.09, 0, -3.022839, 0, 2.7550945, 36.730568, -0.6575641, -72.924385)
+
+[node name="Mini_island8" parent="Forest Island" unique_id=1188638425 instance=ExtResource("16_fpfj3")]
+
+[node name="character-k3" parent="Forest Island/Mini_island8" unique_id=504023583 instance=ExtResource("23_sph85")]
+transform = Transform3D(-0.08878427, -4.831125e-17, -0.026130628, 0, 0.09254983, 0, 0.026130626, 9.108289e-10, -0.08878426, -0.84516907, 0.2613867, -0.11511421)
+
+[node name="patch-grass2" parent="Forest Island/Mini_island8" unique_id=1190619517 instance=ExtResource("59_mplfx")]
+transform = Transform3D(2.3889067, 0, 1.6479963, 0, 2.9022005, 0, -1.6479963, 0, 2.3889067, 1.069025, 0.25492808, -0.9445343)
+
+[node name="patch-grass3" parent="Forest Island/Mini_island8" unique_id=1645128047 instance=ExtResource("59_mplfx")]
+transform = Transform3D(1.2994865, 0, 2.595015, 0, 2.9022005, 0, -2.595015, 0, 1.2994865, -1.0889587, 0.2549282, -0.18486023)
+
+[node name="resource-stone-large2" parent="Forest Island/Mini_island8" unique_id=1803416264 instance=ExtResource("30_1w2xm")]
+transform = Transform3D(1.4515795, 0, -2.2873235, 0, 2.7090464, 0, 2.2873235, 0, 1.4515795, 0.98848915, 0.2527469, -2.1669617)
+
+[node name="rock-b2" parent="Forest Island/Mini_island8" unique_id=586554332 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(1.1100245, 0, 0, 0, 1.1100245, 0, 0, 0, 1.1100245, 1.1871719, 0.08830731, -3.3040981)
+
+[node name="rock-c2" parent="Forest Island/Mini_island8" unique_id=764519159 instance=ExtResource("55_8h1yq")]
+transform = Transform3D(-1.37048, 0, 0.4007563, 0, 1.4278729, 0, -0.4007563, 0, -1.37048, 2.6707153, 0.16152957, -3.3193398)
+
+[node name="metal-panel-screws2" parent="Forest Island/Mini_island8" unique_id=1002323736 instance=ExtResource("77_8qby0")]
+transform = Transform3D(0.58821434, -0.018822016, 0.029254746, 0.026831657, -0.06989885, -0.5844659, 0.022139791, 0.5847786, -0.06891986, 2.3995953, 0.27988136, -2.516653)
+
+[node name="resource-stone2" parent="Forest Island/Mini_island8" unique_id=931366826 instance=ExtResource("63_nn00d")]
+transform = Transform3D(1.1613692, 0, 0, 0, 1.1613692, 0, 0, 0, 1.1613692, 2.8072624, 0.25152382, -2.2114506)
+
+[node name="tree2" parent="Forest Island/Mini_island8" unique_id=585557611 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.82151586, 0, 0, 0, 0.82151586, 0, 0, 0, 0.82151586, 0.8083248, 0.22321014, -0.037927628)
+
+[node name="tree3" parent="Forest Island/Mini_island8" unique_id=66010406 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.90953547, 0, 0, 0, 0.90953547, 0, 0, 0, 0.90953547, 1.4048748, 0.22321014, 0.10610771)
+
+[node name="tree5" parent="Forest Island/Mini_island8" unique_id=1720565940 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.9657702, 0, 0, 0, 0.9657702, 0, 0, 0, 0.9657702, 1.4048748, 0.49170423, 1.7344246)
+
+[node name="tree6" parent="Forest Island/Mini_island8" unique_id=51625425 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.8640951, 0.08624815, -0.270473, -0.09033483, 0.9050383, 0, 0.26913565, 0.02686331, 0.8683888, 0.82590485, 0.49170423, 2.293251)
+
+[node name="tree7" parent="Forest Island/Mini_island8" unique_id=1958455582 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.86797065, 0, 0, 0, 0.86797065, 0, 0, 0, 0.86797065, 2.4198093, 0.49170423, 2.293251)
+
+[node name="tree8" parent="Forest Island/Mini_island8" unique_id=721646309 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.27897552, 0, 1.0339291, 0, 1.0709046, 0, -1.0339291, 0, 0.27897552, 2.4198093, 0.49170423, 3.24082)
+
+[node name="tree4" parent="Forest Island/Mini_island8" unique_id=12881169 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(1.183374, 0, 0, 0, 1.183374, 0, 0, 0, 1.183374, 0.98902893, 0.22321014, 0.4531498)
+
+[node name="tree-tall2" parent="Forest Island/Mini_island8" unique_id=838220721 instance=ExtResource("79_mitij")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.49385452, 0.1418728, 0.6100273)
+
+[node name="tree-trunk2" parent="Forest Island/Mini_island8" unique_id=60630594 instance=ExtResource("80_nmx32")]
+transform = Transform3D(0.72860634, 0, 0, 0, 0.72860634, 0, 0, 0, 0.72860634, 0.37282372, 0.2560085, -0.4566288)
+
+[node name="tree-log2" parent="Forest Island/Mini_island8" unique_id=1397818910 instance=ExtResource("34_v8qla")]
+transform = Transform3D(0.5977298, 0, 0.41234618, 0, 0.72616136, 0, -0.41234618, 0, 0.5977298, 0.041376114, 0.34864044, -0.52804756)
+
+[node name="tree-log3" parent="Forest Island/Mini_island8" unique_id=1517547283 instance=ExtResource("34_v8qla")]
+transform = Transform3D(-0.17664613, 0.52489334, 0.46967372, -0.6882328, -0.23161593, 0, 0.14980681, -0.4451419, 0.55382025, -0.17459106, 0.36542472, -0.39578438)
+
+[node name="tree-tall3" parent="Forest Island/Mini_island8" unique_id=172811389 instance=ExtResource("79_mitij")]
+transform = Transform3D(1.0953546, 0, 0, 0, 1.0953546, 0, 0, 0, 1.0953546, 0.20040512, 0.14510702, 0.33119202)
+
+[node name="resource-stone-large3" parent="Forest Island/Mini_island8" unique_id=979312182 instance=ExtResource("30_1w2xm")]
+transform = Transform3D(1.8312957, 0, 0, 0, 1.8312957, 0, 0, 0, 1.8312957, -1.1092339, 0.25600633, 1.0307808)
+
+[node name="rock-b3" parent="Forest Island/Mini_island8" unique_id=1347728598 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(0.789731, 0, 0, 0, 0.789731, 0, 0, 0, 0.789731, -1.6226673, 0.2594071, 0.54092026)
+
+[node name="resource-wood2" parent="Forest Island/Mini_island8" unique_id=2055281220 instance=ExtResource("69_wnkxs")]
+transform = Transform3D(1.0317848, 0, 0, 0, 1.0317848, 0, 0, 0, 1.0317848, -0.7417412, 0.25504786, 0.3363285)
+
+[node name="resource-planks2" parent="Forest Island/Mini_island8" unique_id=250999085 instance=ExtResource("66_aoymy")]
+transform = Transform3D(0.38654184, 0, 0.40167642, 0, 0.5574572, 0, -0.40167642, 0, 0.38654184, -1.203907, 0.25375506, 0.18621063)
+
+[node name="metal-panel-screws-narrow2" parent="Forest Island/Mini_island8" unique_id=18856224 instance=ExtResource("81_lo0ny")]
+transform = Transform3D(0.0153522, 0.2435348, -0.015321906, 0, 0.0153522, 0.2440163, 0.2440163, -0.015321906, 0.00096397224, -1.0087242, 0.26238024, 0.10575104)
+
+[node name="grass-large2" parent="Forest Island/Mini_island8" unique_id=295435660 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, 0.2799549, 0.25152665, -2.0607796)
+
+[node name="grass-large3" parent="Forest Island/Mini_island8" unique_id=1578774349 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.34062335, 0, 0.53673655, 0, 0.63569677, 0, -0.53673655, 0, 0.34062335, 0.2799549, 0.25152665, -1.7333889)
+
+[node name="grass-large4" parent="Forest Island/Mini_island8" unique_id=862458299 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.5570653, 0, -0.30624923, 0, 0.63569677, 0, 0.30624923, 0, 0.5570653, -0.11348915, 0.25152665, -1.7333889)
+
+[node name="grass-large5" parent="Forest Island/Mini_island8" unique_id=665240424 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.036577445, 0, -0.654235, 0, 0.65525675, 0, 0.654235, 0, 0.036577445, -0.11348915, 0.25152665, -1.3475418)
+
+[node name="grass-large6" parent="Forest Island/Mini_island8" unique_id=1135254307 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.19157866, 0, -0.62662506, 0, 0.65525675, 0, 0.62662506, 0, -0.19157866, 0.26984787, 0.25152665, -1.3475418)
+
+[node name="grass-large7" parent="Forest Island/Mini_island8" unique_id=1700996426 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.27066657, 0, 0.5751956, 0, 0.63569677, 0, -0.5751956, 0, -0.27066657, 0.10398483, 0.25152665, -1.4784622)
+
+[node name="grass-large8" parent="Forest Island/Mini_island8" unique_id=1352576205 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.27066654, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.27066654, 0.10398483, 0.25152665, -1.1510715)
+
+[node name="grass-large9" parent="Forest Island/Mini_island8" unique_id=2114020173 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.27066654, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.27066654, -0.19044685, 0.25152665, -1.036562)
+
+[node name="grass-large12" parent="Forest Island/Mini_island8" unique_id=393204014 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.036577445, 0, -0.654235, 0, 0.65525675, 0, 0.654235, 0, 0.036577445, -1.27738, 0.25152665, -0.5856209)
+
+[node name="grass-large13" parent="Forest Island/Mini_island8" unique_id=1077124959 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.27066657, 0, 0.5751956, 0, 0.63569677, 0, -0.5751956, 0, -0.27066657, -1.0599041, 0.25152665, -0.7165413)
+
+[node name="grass-large14" parent="Forest Island/Mini_island8" unique_id=424504447 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2706665, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.2706665, -1.0599041, 0.25152665, -0.38915062)
+
+[node name="grass-large15" parent="Forest Island/Mini_island8" unique_id=1738969050 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2706665, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.2706665, -1.3543358, 0.25152665, -0.27464104)
+
+[node name="grass-large17" parent="Forest Island/Mini_island8" unique_id=1160803011 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.036577445, 0, -0.654235, 0, 0.65525675, 0, 0.654235, 0, 0.036577445, 1.2437515, 0.48414385, 2.7764053)
+
+[node name="grass-large18" parent="Forest Island/Mini_island8" unique_id=1065945427 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2706665, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.2706665, 1.1667957, 0.48414385, 3.087387)
+
+[node name="grass-large19" parent="Forest Island/Mini_island8" unique_id=1961388081 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.036577445, 0, -0.654235, 0, 0.65525675, 0, 0.654235, 0, 0.036577445, 1.2437515, 0.48414385, 3.5283337)
+
+[node name="grass-large20" parent="Forest Island/Mini_island8" unique_id=1663594777 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2706665, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.2706665, 0.7939167, 0.48414385, 3.8393154)
+
+[node name="grass-large16" parent="Forest Island/Mini_island8" unique_id=1701715497 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.27066654, 0, 0.57519555, 0, 0.63569677, 0, -0.57519555, 0, -0.27066654, -1.7454758, 0.25152665, -0.5223732)
+
+[node name="grass-large10" parent="Forest Island/Mini_island8" unique_id=104428289 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2789948, 0, 0.592894, 0, 0.65525675, 0, -0.592894, 0, -0.2789948, -0.28946114, 0.25152665, -0.76522636)
+
+[node name="grass-large11" parent="Forest Island/Mini_island8" unique_id=1194135597 instance=ExtResource("19_devvj")]
+transform = Transform3D(-0.2789948, 0, 0.592894, 0, 0.65525675, 0, -0.592894, 0, -0.2789948, 0.093875885, 0.25152665, -0.76522636)
+
+[node name="rock-b4" parent="Forest Island/Mini_island8" unique_id=766508304 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(0.42787287, 0, 0, 0, 0.42787287, 0, 0, 0, 0.42787287, -0.4783535, 0.25353426, -1.212637)
+
+[node name="grass-patch2" parent="Forest Island/Mini_island8" unique_id=1640467009 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -2.2717552, 0.2492282, 0.042448044)
+
+[node name="grass-patch3" parent="Forest Island/Mini_island8" unique_id=855219734 instance=ExtResource("21_gb15f")]
+transform = Transform3D(-0.03360501, 0, -0.24217835, 0, 0.24449877, 0, 0.24217835, 0, -0.03360501, -2.2717552, 0.2492282, -0.39761353)
+
+[node name="grass-patch4" parent="Forest Island/Mini_island8" unique_id=52564224 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -2.5627117, 0.2492282, 0.25292206)
+
+[node name="grass-patch5" parent="Forest Island/Mini_island8" unique_id=1417594412 instance=ExtResource("21_gb15f")]
+transform = Transform3D(-0.03360501, 0, -0.24217835, 0, 0.24449877, 0, 0.24217835, 0, -0.03360501, -2.2544594, 0.2492282, -1.1003361)
+
+[node name="grass-patch6" parent="Forest Island/Mini_island8" unique_id=1550927589 instance=ExtResource("21_gb15f")]
+transform = Transform3D(-0.08121299, 0, -0.23061678, 0, 0.24449877, 0, 0.23061678, 0, -0.08121299, 0.67458916, 0.2492282, -1.1491413)
+
+[node name="grass-patch7" parent="Forest Island/Mini_island8" unique_id=1667346092 instance=ExtResource("21_gb15f")]
+transform = Transform3D(-0.08121298, 0, -0.23061676, 0, 0.24449877, 0, 0.23061676, 0, -0.08121298, -1.677515, 0.2492282, -0.80467224)
+
+[node name="grass-patch8" parent="Forest Island/Mini_island8" unique_id=174841723 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100898, 0, 0.20643714, 0, 0.24449877, 0, -0.20643714, 0, 0.13100898, -2.3999138, 0.2492282, 0.72195435)
+
+[node name="grass-patch9" parent="Forest Island/Mini_island8" unique_id=2076504650 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100897, 0, 0.20643713, 0, 0.24449877, 0, -0.20643713, 0, 0.13100897, -1.6723671, 0.2492282, 0.9665222)
+
+[node name="grass-patch10" parent="Forest Island/Mini_island8" unique_id=625945930 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100898, 0, 0.20643714, 0, 0.24449877, 0, -0.20643714, 0, 0.13100898, 1.8282356, 0.2537206, -0.8501358)
+
+[node name="grass-patch11" parent="Forest Island/Mini_island8" unique_id=1987952991 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100897, 0, 0.20643713, 0, 0.24449877, 0, -0.20643713, 0, 0.13100897, -1.9438534, 0.2492282, 0.37094498)
+
+[node name="grass-patch12" parent="Forest Island/Mini_island8" unique_id=1578078912 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100897, 0, 0.20643713, 0, 0.24449877, 0, -0.20643713, 0, 0.13100897, -2.5648136, 0.2492282, -0.110609055)
+
+[node name="grass-patch13" parent="Forest Island/Mini_island8" unique_id=564728586 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.13100897, 0, 0.20643711, 0, 0.24449877, 0, -0.20643711, 0, 0.13100897, -2.804823, 0.2492282, -0.3767376)
+
+[node name="grass2" parent="Forest Island/Mini_island8" unique_id=327910880 instance=ExtResource("75_a43ws")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -0.5909481, 0.26268685, -0.9159584)
+
+[node name="patch-grass-foliage2" parent="Forest Island/Mini_island8" unique_id=1176784110 instance=ExtResource("18_kjvhd")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, 1.1127319, 0.2077918, -0.8534775)
+
+[node name="grass-plant2" parent="Forest Island/Mini_island8" unique_id=248460850 instance=ExtResource("24_o7g6l")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -0.8255005, 0.2556817, -1.0524025)
+
+[node name="grass-plant3" parent="Forest Island/Mini_island8" unique_id=635643664 instance=ExtResource("24_o7g6l")]
+transform = Transform3D(-0.19214106, 0, -0.15120009, 0, 0.24449877, 0, 0.15120009, 0, -0.19214106, -0.6644993, 0.2556817, -0.5494118)
+
+[node name="grass-plant4" parent="Forest Island/Mini_island8" unique_id=393974173 instance=ExtResource("24_o7g6l")]
+transform = Transform3D(-0.09553329, 0, -0.22506231, 0, 0.24449877, 0, 0.22506231, 0, -0.09553329, -0.3543415, 0.2556817, -0.22943687)
+
+[node name="patch-sand2" parent="Forest Island/Mini_island8" unique_id=1674508409 instance=ExtResource("16_fpfj3")]
+transform = Transform3D(0.75711805, 0, -0.072122164, 0, 1.4469438, 0, 0.07557043, 0, 0.7225709, 1.2117481, 0.11606833, 3.0041676)
+
+[node name="patch-grass4" parent="Forest Island/Mini_island8" unique_id=841979672 instance=ExtResource("59_mplfx")]
+transform = Transform3D(-3.5730684, 0, 0.29356775, 0, 2.3422983, 0, -0.45138338, 0, -2.3238287, 1.3992424, 0.48993558, 3.188511)
+
+[node name="patch-grass5" parent="Forest Island/Mini_island8" unique_id=1115023612 instance=ExtResource("59_mplfx")]
+transform = Transform3D(2.2285671, 0, 0.6152344, 0, 1.5745721, 0, -0.9459706, 0, 1.4494014, 1.9219284, 0.48993558, 2.1482582)
+
+[node name="patch-grass6" parent="Forest Island/Mini_island8" unique_id=832353240 instance=ExtResource("59_mplfx")]
+transform = Transform3D(2.2285671, 0, 0.6152344, 0, 1.5745721, 0, -0.9459706, 0, 1.4494014, 0.18003082, 0.48993558, 2.739664)
+
+[node name="patch-grass7" parent="Forest Island/Mini_island8" unique_id=943064230 instance=ExtResource("59_mplfx")]
+transform = Transform3D(0.45944226, 0, 0.47743118, 0, 0.6625917, 0, -0.47743118, 0, 0.45944226, -0.14116669, 0.25070807, 1.0295525)
+
+[node name="patch-grass8" parent="Forest Island/Mini_island8" unique_id=1393589189 instance=ExtResource("59_mplfx")]
+transform = Transform3D(0.45944226, 0, 0.47743118, 0, 0.6625917, 0, -0.47743118, 0, 0.45944226, -0.73264503, 0.25134435, 1.0254593)
+
+[node name="Node3D" parent="Forest Island/Mini_island8" unique_id=539216828 instance=ExtResource("82_mitij")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, -0.18940735, 0.48606855, 2.609705)
+
+[node name="Node3D2" parent="Forest Island/Mini_island8" unique_id=368252281 instance=ExtResource("82_mitij")]
+transform = Transform3D(0.0994449, 0, 0.6278703, 0, 0.63569677, 0, -0.6278703, 0, 0.0994449, 0.52560806, 0.48606855, 2.9815865)
+
+[node name="tree-tall4" parent="Forest Island/Mini_island8" unique_id=38170380 instance=ExtResource("79_mitij")]
+transform = Transform3D(-0.3150122, 0, 1.2922316, 0, 1.3300734, 0, -1.2922316, 0, -0.3150122, 2.0661545, 0.47207183, 3.9561863)
+
+[node name="tree-tall5" parent="Forest Island/Mini_island8" unique_id=1244521158 instance=ExtResource("79_mitij")]
+transform = Transform3D(-0.19700243, 0, -1.0327226, 0, 1.0513448, 0, 1.0327226, 0, -0.19700243, 1.5344601, 0.47207183, 3.099144)
+
+[node name="tree-tall6" parent="Forest Island/Mini_island8" unique_id=218624904 instance=ExtResource("79_mitij")]
+transform = Transform3D(-0.16264147, 0, -0.85259646, 0, 0.86797065, 0, 0.85259646, 0, -0.16264147, 1.0497608, 0.47207183, 4.332321)
+
+[node name="tree9" parent="Forest Island/Mini_island8" unique_id=1146283327 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.92420536, 0, 0, 0, 0.92420536, 0, 0, 0, 0.92420536, 1.3594227, 0.48890942, 3.8117294)
+
+[node name="tree-tall7" parent="Forest Island/Mini_island8" unique_id=2036028897 instance=ExtResource("79_mitij")]
+transform = Transform3D(0.8777506, 0, 0, 0, 0.8777506, 0, 0, 0, 0.8777506, -0.8879204, 0.490058, 3.0539455)
+
+[node name="rock-b5" parent="Forest Island/Mini_island8" unique_id=412156506 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(1.2738386, 0, 0, 0, 1.2738386, 0, 0, 0, 1.2738386, -0.68304825, 0.085886404, 4.399086)
+
+[node name="rock-c3" parent="Forest Island/Mini_island8" unique_id=1222053362 instance=ExtResource("55_8h1yq")]
+transform = Transform3D(-0.8327535, 0, -0.6050307, 0, 1.0293398, 0, 0.6050307, 0, -0.8327535, -1.71735, 0.14335693, 3.80752)
+
+[node name="rock-a2" parent="Forest Island/Mini_island8" unique_id=94495126 instance=ExtResource("83_d646h")]
+transform = Transform3D(1.207824, 0, 0, 0, 1.207824, 0, 0, 0, 1.207824, -1.707468, 0.16077362, 4.541235)
+
+[node name="rock-b6" parent="Forest Island/Mini_island8" unique_id=1104114301 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(0.5721271, 0, 0, 0, 0.5721271, 0, 0, 0, 0.5721271, -1.716877, 0.15431894, 3.264717)
+
+[node name="rock-b7" parent="Forest Island/Mini_island8" unique_id=1092854328 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(-0.17951061, 0, 0.73638195, 0, 0.7579462, 0, -0.73638195, 0, -0.17951061, -2.0134182, 0.15431894, 2.6879158)
+
+[node name="rock-b8" parent="Forest Island/Mini_island8" unique_id=1836614457 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(-0.08012359, 0, -0.91581714, 0, 0.9193154, 0, 0.91581714, 0, -0.08012359, -2.299942, 0.15431894, 3.481203)
+
+[node name="rock-sand-b2" parent="Forest Island/Mini_island8" unique_id=2003806888 instance=ExtResource("84_5y3io")]
+transform = Transform3D(-0.5961639, 0, -0.79981536, 0, 0.99755496, 0, 0.79981536, 0, -0.5961639, -0.15334702, 0.47964817, 3.7297153)
+
+[node name="grass-large21" parent="Forest Island/Mini_island8" unique_id=251496875 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, -0.6859703, 0.50383776, 3.317068)
+
+[node name="metal-panel-screws-half2" parent="Forest Island/Mini_island8" unique_id=844699307 instance=ExtResource("85_5y3io")]
+transform = Transform3D(0.35772073, 0.37099332, -0.023340914, 0, 0.03239314, 0.5148744, 0.37172684, -0.35701483, 0.02246146, -1.2347336, 0.47946137, 2.5613785)
+
+[node name="workbench-anvil2" parent="Forest Island/Mini_island8" unique_id=341993748 instance=ExtResource("56_fykug")]
+transform = Transform3D(0.5721271, 0, 0, 0, 0.5721271, 0, 0, 0, 0.5721271, -1.7242031, 0.25489655, -0.09916687)
+
+[node name="campfire-pit2" parent="Forest Island/Mini_island8" unique_id=113754158 instance=ExtResource("36_y1tbi")]
+transform = Transform3D(0.95843524, 0, 0, 0, 0.95843524, 0, 0, 0, 0.95843524, -1.3804188, 0.25744793, -1.0181046)
+
+[node name="tool-pickaxe-upgraded2" parent="Forest Island/Mini_island8" unique_id=1213344612 instance=ExtResource("86_1nwvn")]
+transform = Transform3D(0.32484224, -0.6109392, 7.2880235e-09, -0.042616703, -0.022659702, 0.69024605, -0.609451, -0.32405096, -0.048266403, -1.9267883, 0.27287194, -0.01878357)
+
+[node name="tent-canvas-half2" parent="Forest Island/Mini_island8" unique_id=1162253033 instance=ExtResource("53_yf3a2")]
+transform = Transform3D(0.85085577, 0, 0, 0, 0.85085577, 0, 0, 0, 0.85085577, -1.660326, 0.25647533, 1.431427)
+
+[node name="rock-b9" parent="Forest Island/Mini_island8" unique_id=1518020479 instance=ExtResource("45_y1tbi")]
+transform = Transform3D(0.12938288, 0, -0.78153884, 0, 0.792176, 0, 0.78153884, 0, 0.12938288, -0.064287186, 0.16077362, 4.940508)
+
+[node name="Mini_island9" parent="Forest Island" unique_id=1156398148 instance=ExtResource("16_fpfj3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.849789)
+
+[node name="character-k3" parent="Forest Island/Mini_island9" unique_id=746805593 instance=ExtResource("23_sph85")]
+transform = Transform3D(-0.08878427, -4.831125e-17, -0.026130628, 0, 0.092549846, 0, 0.026130626, 9.108289e-10, -0.08878426, -2.3675728, 0.2613867, 0.4626503)
+
+[node name="rock-flat-grass2" parent="Forest Island/Mini_island9" unique_id=2013430831 instance=ExtResource("40_c2s76")]
+transform = Transform3D(-1.1547428, 0, -1.9218152, 0, 2.2420537, 0, 1.9218152, 0, -1.1547428, 0.5162449, 0.25786537, -0.0060272217)
+
+[node name="patch-grass-foliage3" parent="Forest Island/Mini_island9" unique_id=976945225 instance=ExtResource("18_kjvhd")]
+transform = Transform3D(0.398533, 0, 0, 0, 0.398533, 0, 0, 0, 0.398533, -0.8465843, 0.24900691, -0.56375885)
+
+[node name="patch-grass9" parent="Forest Island/Mini_island9" unique_id=899024846 instance=ExtResource("19_40n85")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -1.0444012, 0.2529781, 0.4206581)
+
+[node name="patch-grass10" parent="Forest Island/Mini_island9" unique_id=1428482368 instance=ExtResource("59_mplfx")]
+transform = Transform3D(1.7408313, 0, 0, 0, 1.7408313, 0, 0, 0, 1.7408313, -2.158121, 0.25042832, -0.13428879)
+
+[node name="patch-grass11" parent="Forest Island/Mini_island9" unique_id=252851477 instance=ExtResource("59_mplfx")]
+transform = Transform3D(1.7408313, 0, 0, 0, 1.7408313, 0, 0, 0, 1.7408313, -1.4363098, 0.25042832, 0.90735626)
+
+[node name="metal-panel-screws3" parent="Forest Island/Mini_island9" unique_id=2121317620 instance=ExtResource("77_8qby0")]
+transform = Transform3D(-0.17866857, 0, 0.50735694, 0, 0.5378973, 0, -0.50735694, 0, -0.17866857, -3.1823158, 0.2454824, -0.058906555)
+
+[node name="metal-panel-screws4" parent="Forest Island/Mini_island9" unique_id=803933532 instance=ExtResource("77_8qby0")]
+transform = Transform3D(-0.36301294, 0.014455286, 0.39666882, -0.009374737, 0.5370784, -0.028151372, -0.3968214, -0.02591197, -0.3622083, -3.0617275, 0.2454824, 0.26877213)
+
+[node name="resource-stone-large4" parent="Forest Island/Mini_island9" unique_id=1439326634 instance=ExtResource("30_1w2xm")]
+transform = Transform3D(1.212714, 0, 0, 0, 1.212714, 0, 0, 0, 1.212714, -1.8472366, 0.24628884, -1.0924625)
+
+[node name="campfire-pit3" parent="Forest Island/Mini_island9" unique_id=311371545 instance=ExtResource("36_y1tbi")]
+transform = Transform3D(0.7579462, 0, 0, 0, 0.7579462, 0, 0, 0, 0.7579462, -2.789713, 0.24824497, -0.53899765)
+
+[node name="campfire-stand2" parent="Forest Island/Mini_island9" unique_id=512012901 instance=ExtResource("61_xncey")]
+transform = Transform3D(0.9657702, 0, 0, 0, 0.9657702, 0, 0, 0, 0.9657702, -2.7919807, 0.16077362, -0.52573013)
+
+[node name="tree-log4" parent="Forest Island/Mini_island9" unique_id=376390114 instance=ExtResource("34_v8qla")]
+transform = Transform3D(0.10222844, 0, 0.61751217, 0, 0.62591684, 0, -0.61751217, 0, 0.10222844, -2.7992802, 0.29414636, -0.8004265)
+
+[node name="tree-log5" parent="Forest Island/Mini_island9" unique_id=232026523 instance=ExtResource("34_v8qla")]
+transform = Transform3D(0.026210709, 0, 0.62536776, 0, 0.62591684, 0, -0.62536776, 0, 0.026210709, -2.7992802, 0.29414636, -0.2595749)
+
+[node name="tree-tall8" parent="Forest Island/Mini_island9" unique_id=2014798203 instance=ExtResource("79_mitij")]
+transform = Transform3D(0.8386308, 0, 0, 0, 0.8386308, 0, 0, 0, 0.8386308, -1.3149433, 0.16077362, 1.0748253)
+
+[node name="tree10" parent="Forest Island/Mini_island9" unique_id=973261757 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.7359413, 0, 0, 0, 0.7359413, 0, 0, 0, 0.7359413, -1.5550766, 0.23424438, 1.383419)
+
+[node name="tree-trunk3" parent="Forest Island/Mini_island9" unique_id=472775339 instance=ExtResource("80_nmx32")]
+transform = Transform3D(0.68459654, 0, 0, 0, 0.68459654, 0, 0, 0, 0.68459654, -1.643755, 0.24917853, 1.0334282)
+
+[node name="tent-canvas2" parent="Forest Island/Mini_island9" unique_id=448591189 instance=ExtResource("54_gdb40")]
+transform = Transform3D(0.4868643, 0, 0.6186942, 0, 0.78728604, 0, -0.6186942, 0, 0.4868643, -2.036169, 0.23625676, 0.31565857)
+
+[node name="tent-canvas3" parent="Forest Island/Mini_island9" unique_id=199320028 instance=ExtResource("54_gdb40")]
+transform = Transform3D(-0.028849065, 0, 0.7867573, 0, 0.78728604, 0, -0.7867573, 0, -0.028849065, -2.036169, 0.23625676, -0.31010818)
+
+[node name="tent-canvas4" parent="Forest Island/Mini_island9" unique_id=1414870460 instance=ExtResource("54_gdb40")]
+transform = Transform3D(-0.028849065, 0, 0.7867573, 0, 0.78728604, 0, -0.7867573, 0, -0.028849065, -1.0906334, 0.3549537, -0.88144684)
+
+[node name="tent-canvas6" parent="Forest Island/Mini_island9" unique_id=1536571947 instance=ExtResource("54_gdb40")]
+transform = Transform3D(0.33147562, 0, 0.71410316, 0, 0.78728604, 0, -0.71410316, 0, 0.33147562, -1.1055069, 0.3549537, -0.31521225)
+
+[node name="tent-canvas5" parent="Forest Island/Mini_island9" unique_id=1411998835 instance=ExtResource("54_gdb40")]
+transform = Transform3D(0.28085488, 0, 0.73548615, 0, 0.78728604, 0, -0.73548615, 0, 0.28085488, -1.1406097, 0.32340157, 0.47947693)
+
+[node name="resource-wood3" parent="Forest Island/Mini_island9" unique_id=616462452 instance=ExtResource("69_wnkxs")]
+transform = Transform3D(0.36674643, 0, -0.7323757, 0, 0.8190709, 0, 0.7323757, 0, 0.36674643, -2.1343021, 0.251689, -0.95726013)
+
+[node name="fence-fortified2" parent="Forest Island/Mini_island9" unique_id=1659072390 instance=ExtResource("87_dfq0k")]
+transform = Transform3D(0.34519938, 0.38001493, -0.0507048, 0, 0.068230025, 0.5113606, 0.3833828, -0.3421669, 0.0456548, -2.0567646, 0.38063383, -0.60352325)
+
+[node name="grass-large22" parent="Forest Island/Mini_island9" unique_id=292144524 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, -2.46134, 0.26154494, -0.98074913)
+
+[node name="grass-large23" parent="Forest Island/Mini_island9" unique_id=1154578877 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, -2.46134, 0.26154494, -0.73845863)
+
+[node name="grass-large24" parent="Forest Island/Mini_island9" unique_id=193547437 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.4407933, 0, 0.45805204, 0, 0.63569677, 0, -0.45805204, 0, 0.4407933, -2.46134, 0.26154494, 0.057979584)
+
+[node name="grass-large25" parent="Forest Island/Mini_island9" unique_id=580279699 instance=ExtResource("19_devvj")]
+transform = Transform3D(0.622935, 0, -0.12673755, 0, 0.63569677, 0, 0.12673755, 0, 0.622935, -2.719698, 0.26154494, -0.05899048)
+
+[node name="grass3" parent="Forest Island/Mini_island9" unique_id=474522685 instance=ExtResource("67_ytdkf")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, -2.6638203, 0.22980669, -0.97415733)
+
+[node name="grass4" parent="Forest Island/Mini_island9" unique_id=830709456 instance=ExtResource("75_a43ws")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -1.5004807, 0.34238684, -0.829504)
+
+[node name="grass-plant5" parent="Forest Island/Mini_island9" unique_id=996531121 instance=ExtResource("24_o7g6l")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -1.5029392, 0.34466457, -0.55957794)
+
+[node name="grass-plant6" parent="Forest Island/Mini_island9" unique_id=1744147959 instance=ExtResource("24_o7g6l")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -1.5029392, 0.24675965, -1.4893551)
+
+[node name="grass-patch14" parent="Forest Island/Mini_island9" unique_id=689645721 instance=ExtResource("21_gb15f")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, -0.53772736, 0.32970577, -0.5890808)
+
+[node name="tree-tall9" parent="Forest Island/Mini_island9" unique_id=1462270528 instance=ExtResource("79_mitij")]
+transform = Transform3D(1.3080684, 0, 0, 0, 1.3080684, 0, 0, 0, 1.3080684, 1.3473911, 0.61981004, -0.5210762)
+
+[node name="tree11" parent="Forest Island/Mini_island9" unique_id=250793415 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(1.3716382, 0, 0, 0, 1.3716382, 0, 0, 0, 1.3716382, 0.64780617, 0.60203755, -0.083683014)
+
+[node name="tree12" parent="Forest Island/Mini_island9" unique_id=1483718518 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(1.089797, 0, 0.6548161, 0, 1.2713935, 0, -0.6548161, 0, 1.089797, 0.15481949, 0.60203755, 0.67933655)
+
+[node name="tree13" parent="Forest Island/Mini_island9" unique_id=1728086787 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(1.089797, 0, 0.6548161, 0, 1.2713935, 0, -0.6548161, 0, 1.089797, 1.2192574, 0.60203755, 0.37031174)
+
+[node name="tree14" parent="Forest Island/Mini_island9" unique_id=1612258613 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(1.089797, 0, 0.6548161, 0, 1.2713935, 0, -0.6548161, 0, 1.089797, 1.2192574, 0.23847406, 2.1807594)
+
+[node name="tree15" parent="Forest Island/Mini_island9" unique_id=1900297304 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.44788, 0, -1.4379771, 0, 1.5061125, 0, 1.4379771, 0, 0.44788, 2.4058895, 0.23847406, 1.302803)
+
+[node name="tree16" parent="Forest Island/Mini_island9" unique_id=261361407 instance=ExtResource("78_lo0ny")]
+transform = Transform3D(0.3133706, 0, -1.0061171, 0, 1.0537897, 0, 1.0061171, 0, 0.3133706, 0.016010284, 0.20882131, 1.9552307)
+
+[node name="patch-grass12" parent="Forest Island/Mini_island9" unique_id=1003480103 instance=ExtResource("59_mplfx")]
+transform = Transform3D(1.2004889, 0, 0, 0, 1.2004889, 0, 0, 0, 1.2004889, 0.5587177, 0.6281406, 0.74157333)
+
+[node name="patch-grass13" parent="Forest Island/Mini_island9" unique_id=602328345 instance=ExtResource("59_mplfx")]
+transform = Transform3D(1.2004889, 0, 0, 0, 1.2004889, 0, 0, 0, 1.2004889, 1.1520195, 0.6281406, -0.5158348)
+
+[node name="Node3D3" parent="Forest Island/Mini_island9" unique_id=960398381 instance=ExtResource("82_mitij")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, 1.1280174, 0.72751033, -0.549057)
+
+[node name="Node3D4" parent="Forest Island/Mini_island9" unique_id=580435251 instance=ExtResource("82_mitij")]
+transform = Transform3D(0.63569677, 0, 0, 0, 0.63569677, 0, 0, 0, 0.63569677, 0.2862835, 0.72751033, 0.51208496)
+
+[node name="rocks-sand-a3" parent="Forest Island/Mini_island9" unique_id=1248095006 instance=ExtResource("10_j4qnp")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, 2.078699, 0.25240958, -2.011324)
+
+[node name="rocks-sand-b2" parent="Forest Island/Mini_island9" unique_id=1836063145 instance=ExtResource("88_sef48")]
+transform = Transform3D(0.24449877, 0, 0, 0, 0.24449877, 0, 0, 0, 0.24449877, 0.87028694, 0.25855368, -2.1273232)
+
+[node name="resource-stone-large5" parent="Forest Island/Mini_island9" unique_id=221204186 instance=ExtResource("30_1w2xm")]
+transform = Transform3D(0.5910477, 0, -2.1754165, 0, 2.2542787, 0, 2.1754165, 0, 0.5910477, 0.79459953, 0.08641477, -3.0196705)
+
+[node name="rock-sand-a2" parent="Forest Island/Mini_island9" unique_id=1075138161 instance=ExtResource("64_oy6xi")]
+transform = Transform3D(-0.75267315, 0, -0.2547658, 0, 0.794621, 0, 0.2547658, 0, -0.75267315, 0.31298828, 0.11999203, -3.054514)
+
+[node name="character-k2" parent="." unique_id=1456382612 instance=ExtResource("53_khphd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 1.4522929, 90.993004)

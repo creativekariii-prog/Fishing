@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://b5rta7mbu6odw"]
+
+[ext_resource type="PackedScene" uid="uid://calb4i2tsd3ht" path="res://Survival kit/grass-large.glb" id="1_7oqlf"]
+[ext_resource type="PackedScene" uid="uid://dxwuth6fdmmhv" path="res://Survival kit/grass.glb" id="2_d2gna"]
+
+[node name="Node3D" type="Node3D" unique_id=539216828]
+
+[node name="grass-large2" parent="." unique_id=685854623 instance=ExtResource("1_7oqlf")]
+
+[node name="grass-large5" parent="." unique_id=280368486 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.8231364, 0, -0.56784374, 0, 1, 0, 0.56784374, 0, 0.8231364, 0, 0, -0.38817847)
+
+[node name="grass-large6" parent="." unique_id=318120281 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.1633259, 0, 0.9865721, 0, 1, 0, -0.9865721, 0, 0.1633259, -0.4326362, 0, -0.38817847)
+
+[node name="grass-large7" parent="." unique_id=326667620 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.8241261, 0, 0.5664062, 0, 1, 0, -0.5664062, 0, 0.8241261, -0.42315382, 0, 0.07691777)
+
+[node name="grass-large8" parent="." unique_id=1741485740 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.9948806, 0, -0.10105628, 0, 1, 0, 0.10105628, 0, 0.9948806, -0.42315382, 0, 0.49602604)
+
+[node name="grass-large9" parent="." unique_id=1983297750 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.846193, 0, 0.53287625, 0, 1, 0, -0.53287625, 0, 0.846193, 0.12295818, 0, 0.43240595)
+
+[node name="grass-large10" parent="." unique_id=1513559790 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.85536414, 0, -0.51802695, 0, 1, 0, 0.51802695, 0, 0.85536414, 0.46918833, 0, 0.41850245)
+
+[node name="grass-large3" parent="." unique_id=2146951244 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.8231364, 0, -0.56784374, 0, 1, 0, 0.56784374, 0, 0.8231364, 0.46595228, 0, 0)
+
+[node name="grass-large4" parent="." unique_id=630989365 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.8231364, 0, 0.56784374, 0, 1, 0, -0.56784374, 0, 0.8231364, 0.46595228, 0, -0.47503465)
+
+[node name="grass2" parent="." unique_id=618572973 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7314961, 0, 0.28670603)
+
+[node name="grass3" parent="." unique_id=1901799574 instance=ExtResource("2_d2gna")]
+transform = Transform3D(0.53582674, 0, 0.8443279, 0, 1, 0, -0.8443279, 0, 0.53582674, -0.7299502, 0, -0.16865909)
+
+[node name="grass-large11" parent="." unique_id=928581946 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.79712164, 0, 0.05786705)
+
+[node name="grass4" parent="." unique_id=2145037426 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7129371, 0, 0.45643175)
+
+[node name="grass5" parent="." unique_id=1742794158 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7197739, 0, -0.39109254)
+
+[node name="grass-large12" parent="." unique_id=2060351088 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.6934018, 0, 0.72055113, 0, 1, 0, -0.72055113, 0, 0.6934018, -0.045310408, 0, 0.68475115)
+
+[node name="grass6" parent="." unique_id=920346997 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31165332, 0, 0.76841366)
+
+[node name="grass7" parent="." unique_id=417276447 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.33691528, 0, 0.64976096)
+
+[node name="grass-large13" parent="." unique_id=782785294 instance=ExtResource("1_7oqlf")]
+transform = Transform3D(0.87630665, 0, -0.4817537, 0, 1, 0, 0.4817537, 0, 0.87630665, -0.077291995, 0, -0.658176)
+
+[node name="grass8" parent="." unique_id=596840356 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41649354, 0, -0.7198999)
+
+[node name="grass9" parent="." unique_id=1225068745 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32229087, 0, -0.7141866)
+
+[node name="grass10" parent="." unique_id=2060479428 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7626862, 0, 0.16505125)
+
+[node name="grass11" parent="." unique_id=1143738823 instance=ExtResource("2_d2gna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6634268, 0, -0.23109558)
