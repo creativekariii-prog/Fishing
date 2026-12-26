@@ -15,7 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://c2phl1qeh7poa" path="res://Pirate Kit/Models/GLB format/ship-wreck.glb" id="12_sc1dx"]
 [ext_resource type="PackedScene" uid="uid://dw8h2hm80xabo" path="res://Pirate Kit/Models/GLB format/tool-paddle.glb" id="13_c2ibq"]
 [ext_resource type="PackedScene" uid="uid://j7ixbkj0264g" path="res://Prefabs/Barrel.tscn" id="14_c2ibq"]
-[ext_resource type="PackedScene" uid="uid://cmfgvahovpg8l" path="res://island.tscn" id="16_38apo"]
+[ext_resource type="PackedScene" uid="uid://cmfgvahovpg8l" path="res://Prefabs/island.tscn" id="16_38apo"]
 [ext_resource type="PackedScene" uid="uid://bx82ojlecglcs" path="res://Pirate Kit/Models/GLB format/patch-sand.glb" id="16_fpfj3"]
 [ext_resource type="PackedScene" uid="uid://ijnsweaj2cx0" path="res://Pirate Kit/Models/GLB format/patch-grass-foliage.glb" id="18_kjvhd"]
 [ext_resource type="PackedScene" uid="uid://bplu5yp6dyflf" path="res://Pirate Kit/Models/GLB format/patch-grass.glb" id="19_40n85"]
@@ -30,9 +30,13 @@
 [ext_resource type="PackedScene" uid="uid://bm48qciubmhdp" path="res://Survival kit/rock-b.glb" id="45_y1tbi"]
 [ext_resource type="PackedScene" uid="uid://c7vjjdvu4040d" path="res://Character.tscn" id="53_khphd"]
 [ext_resource type="PackedScene" uid="uid://dtpovhiofkgdo" path="res://Survival kit/tent-canvas-half.glb" id="53_yf3a2"]
+[ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="54_g4yo4"]
 [ext_resource type="PackedScene" uid="uid://4l8w1kqotx7n" path="res://Survival kit/tent-canvas.glb" id="54_gdb40"]
 [ext_resource type="PackedScene" uid="uid://bfel783l27nhv" path="res://Survival kit/rock-c.glb" id="55_8h1yq"]
+[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="55_via5u"]
+[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="56_ac6pf"]
 [ext_resource type="PackedScene" uid="uid://24f8plo706k6" path="res://Survival kit/workbench-anvil.glb" id="56_fykug"]
+[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="57_ek63v"]
 [ext_resource type="PackedScene" uid="uid://d3kplanw8hh5t" path="res://Survival kit/patch-grass.glb" id="59_mplfx"]
 [ext_resource type="PackedScene" uid="uid://b4lntle0do8hv" path="res://Survival kit/campfire-stand.glb" id="61_xncey"]
 [ext_resource type="PackedScene" uid="uid://nu5ejbrlb4df" path="res://Survival kit/resource-stone.glb" id="63_nn00d"]
@@ -72,6 +76,14 @@ sky_material = SubResource("ProceduralSkyMaterial_teme5")
 [sub_resource type="Environment" id="Environment_flgg4"]
 background_mode = 2
 sky = SubResource("Sky_nw33n")
+
+[sub_resource type="Resource" id="Resource_oaklg"]
+script = ExtResource("56_ac6pf")
+duration = 0.3
+transition = 2
+
+[sub_resource type="Resource" id="Resource_4bst2"]
+script = ExtResource("57_ek63v")
 
 [node name="Node3D" type="Node3D" unique_id=1459119598]
 
@@ -563,3 +575,32 @@ transform = Transform3D(-0.75267315, 0, -0.2547658, 0, 0.794621, 0, 0.2547658, 0
 
 [node name="character-k2" parent="." unique_id=1456382612 instance=ExtResource("53_khphd")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 1.4522929, 90.993004)
+
+[node name="Camera3D2" type="Camera3D" parent="." unique_id=847558446]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 3.592293, 95.383)
+top_level = true
+
+[node name="PhantomCameraHost" type="Node" parent="Camera3D2" unique_id=761460892]
+process_priority = 300
+process_physics_priority = 300
+script = ExtResource("54_g4yo4")
+interpolation_mode = 2
+metadata/_custom_type_script = "uid://bd046eokvcnu2"
+
+[node name="PlayerPhantomCamera3D" type="Node3D" parent="." unique_id=738884074 node_paths=PackedStringArray("follow_target")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 3.592293, 95.383)
+top_level = true
+script = ExtResource("55_via5u")
+priority = 1
+follow_mode = 6
+follow_target = NodePath("../character-k2")
+tween_resource = SubResource("Resource_oaklg")
+tween_on_load = false
+camera_3d_resource = SubResource("Resource_4bst2")
+follow_offset = Vector3(0, 2.14, 3.39)
+align_transform_with_view = Callable()
+align_position_with_view = Callable()
+align_rotation_with_view = Callable()
+metadata/_custom_type_script = "uid://csjccrhj5wnx7"

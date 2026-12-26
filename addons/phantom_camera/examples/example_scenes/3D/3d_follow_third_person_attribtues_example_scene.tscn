@@ -87,9 +87,6 @@ follow_damping_value = Vector3(0.05, 0.05, 0.05)
 follow_distance = 4.603
 vertical_rotation_offset = 0.4625122517784973
 spring_length = 4.603
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
-align_rotation_with_view = Callable()
 
 [node name="PlayerAimPhantomCamera3D" type="Node3D" parent="." unique_id=745015789 node_paths=PackedStringArray("follow_target")]
 unique_name_in_owner = true
@@ -105,9 +102,6 @@ follow_offset = Vector3(0, 2.072, 2.091)
 follow_damping_value = Vector3(0, 0, 0)
 follow_distance = 2.056
 spring_length = 2.056
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
-align_rotation_with_view = Callable()
 
 [node name="PlayerCharacterBody3D" parent="." unique_id=1895539859 instance=ExtResource("4_qcyfd")]
 unique_name_in_owner = true
@@ -124,7 +118,6 @@ font_size = 24
 unique_name_in_owner = true
 physics_interpolation_mode = 2
 transform = Transform3D(0.9999992, 0, 0, 0, 0.89493257, 0.4461968, 0, -0.4461969, 0.8949323, 0.009676233, 2.5536485, 9.388383)
-top_level = true
 attributes = SubResource("CameraAttributesPractical_pst8q")
 
 [node name="PhantomCameraHost" type="Node" parent="MainCamera3D" unique_id=1586845704]

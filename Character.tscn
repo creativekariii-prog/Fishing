@@ -1,10 +1,7 @@
 [gd_scene format=4 uid="uid://c7vjjdvu4040d"]
 
-[ext_resource type="Script" uid="uid://cotwd8lqhxq0p" path="res://character.gd" id="1_7ig0a"]
+[ext_resource type="Script" uid="uid://cotwd8lqhxq0p" path="res://Scripts/character.gd" id="1_7ig0a"]
 [ext_resource type="Texture2D" uid="uid://dmk65h1mxifoi" path="res://Blocky Characters/Models/GLB format/Textures/texture-k.png" id="1_oolk3"]
-[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="3_cxxw8"]
-[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="4_e24yd"]
-[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="5_5gddd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aiv82"]
 resource_name = "texture-k"
@@ -1860,12 +1857,6 @@ _data = {
 radius = 0.39941406
 height = 2.7127929
 
-[sub_resource type="Resource" id="Resource_o6gdn"]
-script = ExtResource("4_e24yd")
-
-[sub_resource type="Resource" id="Resource_cxxw8"]
-script = ExtResource("5_5gddd")
-
 [node name="character-k2" type="CharacterBody3D" unique_id=2075699524]
 script = ExtResource("1_7ig0a")
 
@@ -1903,14 +1894,3 @@ libraries/ = SubResource("AnimationLibrary_qvqg1")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1396250467]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.322998, 0)
 shape = SubResource("CapsuleShape3D_7ig0a")
-
-[node name="PhantomCamera3D" type="Node3D" parent="." unique_id=1476118013 node_paths=PackedStringArray("look_at_target")]
-transform = Transform3D(-1, 0, 0, 0, 0.7917468, 0.61084926, 0, 0.61084926, -0.7917468, 0, 4.6023664, -5.9653163)
-script = ExtResource("3_cxxw8")
-look_at_mode = 2
-look_at_target = NodePath("..")
-tween_resource = SubResource("Resource_o6gdn")
-camera_3d_resource = SubResource("Resource_cxxw8")
-align_transform_with_view = Callable()
-align_rotation_with_view = Callable()
-metadata/_custom_type_script = "uid://csjccrhj5wnx7"
