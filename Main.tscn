@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bk01miol54ah" path="res://Pirate Kit/Models/GLB format/cannon.glb" id="1_r0du0"]
 [ext_resource type="PackedScene" uid="uid://clsnr482n2qmv" path="res://Prefabs/Character.tscn" id="3_c6i3y"]
 [ext_resource type="PackedScene" uid="uid://cpcqnwu5g1fw5" path="res://Pirate Kit/Models/GLB format/platform-planks.glb" id="4_c2ibq"]
+[ext_resource type="PackedScene" uid="uid://diyx20fj1hjvb" path="res://player_phantom_camera_3d_2.tscn" id="4_via5u"]
 [ext_resource type="PackedScene" uid="uid://djn8newv7dbhe" path="res://Pirate Kit/Models/GLB format/chest.glb" id="5_j4qnp"]
 [ext_resource type="PackedScene" uid="uid://d4e7b7g62njvc" path="res://Pirate Kit/Models/GLB format/bottle-large.glb" id="6_fpfj3"]
 [ext_resource type="PackedScene" uid="uid://dvexe8eh5pyyl" path="res://Pirate Kit/Models/GLB format/rocks-c.glb" id="8_c6i3y"]
@@ -33,10 +34,7 @@
 [ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="54_g4yo4"]
 [ext_resource type="PackedScene" uid="uid://4l8w1kqotx7n" path="res://Survival kit/tent-canvas.glb" id="54_gdb40"]
 [ext_resource type="PackedScene" uid="uid://bfel783l27nhv" path="res://Survival kit/rock-c.glb" id="55_8h1yq"]
-[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="55_via5u"]
-[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="56_ac6pf"]
 [ext_resource type="PackedScene" uid="uid://24f8plo706k6" path="res://Survival kit/workbench-anvil.glb" id="56_fykug"]
-[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="57_ek63v"]
 [ext_resource type="PackedScene" uid="uid://d3kplanw8hh5t" path="res://Survival kit/patch-grass.glb" id="59_mplfx"]
 [ext_resource type="PackedScene" uid="uid://b4lntle0do8hv" path="res://Survival kit/campfire-stand.glb" id="61_xncey"]
 [ext_resource type="PackedScene" uid="uid://nu5ejbrlb4df" path="res://Survival kit/resource-stone.glb" id="63_nn00d"]
@@ -58,8 +56,35 @@
 [ext_resource type="PackedScene" uid="uid://b2khtav25gwht" path="res://Survival kit/fence-fortified.glb" id="87_dfq0k"]
 [ext_resource type="PackedScene" uid="uid://b5ta7gf48pdjw" path="res://Pirate Kit/Models/GLB format/rocks-sand-b.glb" id="88_sef48"]
 
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_im7ls"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 81.19
+dof_blur_far_transition = 300.0
+dof_blur_near_enabled = true
+dof_blur_near_distance = 0.05
+dof_blur_amount = 0.11
+
+[sub_resource type="GDScript" id="GDScript_xrivr"]
+script/source = "extends Node3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	global_rotation.x = 0
+	global_rotation.y = 0
+	
+	pass
+"
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_flgg4"]
 size = Vector2(400, 400)
+subdivide_width = 100
+subdivide_depth = 100
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_c2ibq"]
 
@@ -77,19 +102,42 @@ sky_material = SubResource("ProceduralSkyMaterial_teme5")
 background_mode = 2
 sky = SubResource("Sky_nw33n")
 
-[sub_resource type="Resource" id="Resource_oaklg"]
-script = ExtResource("56_ac6pf")
-duration = 0.3
-transition = 2
-
-[sub_resource type="Resource" id="Resource_4bst2"]
-script = ExtResource("57_ek63v")
-
 [node name="Node3D" type="Node3D" unique_id=1459119598]
 
+[node name="character-k2" parent="." unique_id=1456382612 instance=ExtResource("53_khphd")]
+transform = Transform3D(0.7080714, 0, -0.7061409, 0, 1, 0, 0.7061409, 0, 0.7080714, 6.902527, 1.4522929, 90.993004)
+min_pitch = -89.0
+
+[node name="Camera3D2" type="Camera3D" parent="." unique_id=847558446]
+physics_interpolation_mode = 2
+transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6521604, 1.4522929, 94.25226)
+top_level = true
+attributes = SubResource("CameraAttributesPractical_im7ls")
+
+[node name="PhantomCameraHost" type="Node" parent="Camera3D2" unique_id=761460892]
+process_priority = 300
+process_physics_priority = 300
+script = ExtResource("54_g4yo4")
+interpolation_mode = 2
+metadata/_custom_type_script = "uid://bd046eokvcnu2"
+
+[node name="PlayerPhantomCamera3D2" parent="." unique_id=755888074 node_paths=PackedStringArray("follow_target") instance=ExtResource("4_via5u")]
+unique_name_in_owner = true
+transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6521604, 1.4522929, 94.25226)
+follow_target = NodePath("../character-k2")
+vertical_rotation_offset = 0.0
+align_transform_with_view = Callable()
+align_position_with_view = Callable()
+align_rotation_with_view = Callable()
+
+[node name="Node3D" type="Marker3D" parent="PlayerPhantomCamera3D2" unique_id=975632567]
+process_priority = 1
+script = SubResource("GDScript_xrivr")
+
 [node name="Water" type="MeshInstance3D" parent="." unique_id=525368292]
-transform = Transform3D(1, 0, 0, 0, 2.0581067, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 2.0581067, 0, 0, 0, 1, -1.4521198, 0.41521358, 1.6618621)
 material_override = ExtResource("1_j4qnp")
+transparency = 0.71
 mesh = SubResource("PlaneMesh_flgg4")
 
 [node name="Area3D" type="Area3D" parent="Water" unique_id=353068450]
@@ -572,35 +620,3 @@ transform = Transform3D(0.5910477, 0, -2.1754165, 0, 2.2542787, 0, 2.1754165, 0,
 
 [node name="rock-sand-a2" parent="Forest Island/Mini_island9" unique_id=1075138161 instance=ExtResource("64_oy6xi")]
 transform = Transform3D(-0.75267315, 0, -0.2547658, 0, 0.794621, 0, 0.2547658, 0, -0.75267315, 0.31298828, 0.11999203, -3.054514)
-
-[node name="character-k2" parent="." unique_id=1456382612 instance=ExtResource("53_khphd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 1.4522929, 90.993004)
-
-[node name="Camera3D2" type="Camera3D" parent="." unique_id=847558446]
-physics_interpolation_mode = 2
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 3.592293, 95.383)
-top_level = true
-
-[node name="PhantomCameraHost" type="Node" parent="Camera3D2" unique_id=761460892]
-process_priority = 300
-process_physics_priority = 300
-script = ExtResource("54_g4yo4")
-interpolation_mode = 2
-metadata/_custom_type_script = "uid://bd046eokvcnu2"
-
-[node name="PlayerPhantomCamera3D" type="Node3D" parent="." unique_id=738884074 node_paths=PackedStringArray("follow_target")]
-unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.902527, 3.592293, 95.383)
-top_level = true
-script = ExtResource("55_via5u")
-priority = 1
-follow_mode = 6
-follow_target = NodePath("../character-k2")
-tween_resource = SubResource("Resource_oaklg")
-tween_on_load = false
-camera_3d_resource = SubResource("Resource_4bst2")
-follow_offset = Vector3(0, 2.14, 3.39)
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
-align_rotation_with_view = Callable()
-metadata/_custom_type_script = "uid://csjccrhj5wnx7"

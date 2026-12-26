@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bybe5xkt1hd5d"]
+
+[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="1_dm7au"]
+[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="2_an2af"]
+[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="3_lo8vg"]
+
+[sub_resource type="Resource" id="Resource_oaklg"]
+script = ExtResource("2_an2af")
+duration = 0.3
+transition = 2
+
+[sub_resource type="Resource" id="Resource_4bst2"]
+script = ExtResource("3_lo8vg")
+fov = 179.0
+
+[node name="PlayerPhantomCamera3D" type="Node3D" unique_id=1365335439 node_paths=PackedStringArray("follow_target")]
+top_level = true
+script = ExtResource("1_dm7au")
+priority = 6
+follow_mode = 6
+follow_target = NodePath("")
+tween_resource = SubResource("Resource_oaklg")
+tween_on_load = false
+camera_3d_resource = SubResource("Resource_4bst2")
+follow_offset = Vector3(0, 2.14, 3.39)
+metadata/_custom_type_script = "uid://csjccrhj5wnx7"

@@ -52,8 +52,7 @@ dead_zone_height = Vector2(0.91612995, 0.15598777)
 dead_zone_depth = Vector2(2, 1)
 show_viewfinder_in_play = true
 spring_length = 6.0
-align_transform_with_view = Callable()
-align_position_with_view = Callable()
+draw_follow_line = true
 
 [node name="PlayerCharacterBody3D" parent="Player" unique_id=1441377097 instance=ExtResource("5_uw36d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)

@@ -1,5 +1,7 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://c18cm3utc5k27"]
 
+[ext_resource type="Texture2D" uid="uid://1ou3hfvar20u" path="res://new_noise_texture_2d.tres" id="1_riqjx"]
+
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_j4qnp"]
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_c2ibq"]
@@ -8,16 +10,11 @@ seamless = true
 as_normal_map = true
 bump_strength = 10.7
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j4qnp"]
-noise = SubResource("FastNoiseLite_j4qnp")
-seamless = true
-as_normal_map = true
-
 [resource]
 transparency = 1
 cull_mode = 2
 depth_draw_mode = 1
-albedo_color = Color(0.12981832, 0.42850646, 0.5345519, 0.47058824)
+albedo_color = Color(0.12941177, 0.42745098, 0.53333336, 0.47058824)
 metallic = 1.0
 roughness = 0.01
 emission = Color(1, 0, 1, 1)
@@ -26,7 +23,7 @@ normal_enabled = true
 normal_scale = 1.2
 normal_texture = SubResource("NoiseTexture2D_c2ibq")
 refraction_enabled = true
-refraction_texture = SubResource("NoiseTexture2D_j4qnp")
+refraction_texture = ExtResource("1_riqjx")
 uv1_scale = Vector3(0.01, 0.01, 0.01)
 uv1_triplanar = true
 uv1_world_triplanar = true

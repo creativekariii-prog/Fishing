@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://diyx20fj1hjvb"]
+
+[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="1_jlj0i"]
+[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="2_8y2bk"]
+[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="3_woa5w"]
+
+[sub_resource type="Resource" id="Resource_ac6pf"]
+script = ExtResource("2_8y2bk")
+duration = 0.3
+transition = 2
+ease = 1
+
+[sub_resource type="Resource" id="Resource_ek63v"]
+script = ExtResource("3_woa5w")
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_oaklg"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 81.19
+dof_blur_far_transition = 300.0
+dof_blur_near_enabled = true
+dof_blur_near_distance = 0.05
+dof_blur_amount = 0.11
+
+[node name="PlayerPhantomCamera3D2" type="Node3D" unique_id=755888074 node_paths=PackedStringArray("follow_target")]
+transform = Transform3D(0.9999992, 0, 0, 0, 0.89493257, 0.4461968, 0, -0.4461969, 0.8949323, 0, 0, 0)
+script = ExtResource("1_jlj0i")
+priority = 10
+follow_mode = 6
+follow_target = NodePath("")
+tween_resource = SubResource("Resource_ac6pf")
+tween_on_load = false
+camera_3d_resource = SubResource("Resource_ek63v")
+attributes = SubResource("CameraAttributesPractical_oaklg")
+follow_damping = true
+follow_damping_value = Vector3(0.05, 0.05, 0.05)
+follow_distance = 4.603
+vertical_rotation_offset = 0.4625122517784973
+spring_length = 4.603
+draw_follow_line = true
