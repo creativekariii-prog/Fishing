@@ -135,7 +135,7 @@ process_priority = 1
 script = SubResource("GDScript_xrivr")
 
 [node name="Water" type="MeshInstance3D" parent="." unique_id=525368292]
-transform = Transform3D(1, 0, 0, 0, 2.0581067, 0, 0, 0, 1, -1.4521198, 0.41521358, 1.6618621)
+transform = Transform3D(1, 0, 0, 0, 2.0581067, 0, 0, 0, 1, -1.452, 0, 1.662)
 material_override = ExtResource("1_j4qnp")
 transparency = 0.71
 mesh = SubResource("PlaneMesh_flgg4")
