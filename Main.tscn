@@ -10,14 +10,14 @@
 [ext_resource type="PackedScene" uid="uid://d4e7b7g62njvc" path="res://Pirate Kit/Models/GLB format/bottle-large.glb" id="6_fpfj3"]
 [ext_resource type="PackedScene" uid="uid://dvexe8eh5pyyl" path="res://Pirate Kit/Models/GLB format/rocks-c.glb" id="8_c6i3y"]
 [ext_resource type="PackedScene" uid="uid://df88yijde8ai5" path="res://Pirate Kit/Models/GLB format/rocks-b.glb" id="9_c2ibq"]
-[ext_resource type="PackedScene" uid="uid://cjsavtte5sqts" path="res://Rocks.tscn" id="9_j4qnp"]
+[ext_resource type="PackedScene" uid="uid://cjsavtte5sqts" path="res://Prefabs/IslandPrefabs/CollisionPrefabs/Rocks.tscn" id="9_j4qnp"]
 [ext_resource type="PackedScene" uid="uid://cfqkkfq8vr8x0" path="res://Pirate Kit/Models/GLB format/rocks-sand-a.glb" id="10_j4qnp"]
-[ext_resource type="PackedScene" uid="uid://ccxayyx24r52i" path="res://Pirate Kit/Models/GLB format/structure-platform-dock-small.glb" id="11_fpfj3"]
+[ext_resource type="PackedScene" uid="uid://dcwyhc8iaasxl" path="res://Prefabs/IslandPrefabs/CollisionPrefabs/structure_platform_dock_small_2.tscn" id="11_im7ls"]
 [ext_resource type="PackedScene" uid="uid://c2phl1qeh7poa" path="res://Pirate Kit/Models/GLB format/ship-wreck.glb" id="12_sc1dx"]
-[ext_resource type="PackedScene" uid="uid://dw8h2hm80xabo" path="res://Pirate Kit/Models/GLB format/tool-paddle.glb" id="13_c2ibq"]
 [ext_resource type="PackedScene" uid="uid://j7ixbkj0264g" path="res://Prefabs/Barrel.tscn" id="14_c2ibq"]
 [ext_resource type="PackedScene" uid="uid://cmfgvahovpg8l" path="res://Prefabs/island.tscn" id="16_38apo"]
 [ext_resource type="PackedScene" uid="uid://bx82ojlecglcs" path="res://Pirate Kit/Models/GLB format/patch-sand.glb" id="16_fpfj3"]
+[ext_resource type="PackedScene" uid="uid://bh3iqce5wug8r" path="res://Prefabs/IslandPrefabs/CollisionPrefabs/tool_paddle_2.tscn" id="17_a34eg"]
 [ext_resource type="PackedScene" uid="uid://ijnsweaj2cx0" path="res://Pirate Kit/Models/GLB format/patch-grass-foliage.glb" id="18_kjvhd"]
 [ext_resource type="PackedScene" uid="uid://bplu5yp6dyflf" path="res://Pirate Kit/Models/GLB format/patch-grass.glb" id="19_40n85"]
 [ext_resource type="PackedScene" uid="uid://calb4i2tsd3ht" path="res://Survival kit/grass-large.glb" id="19_devvj"]
@@ -35,6 +35,8 @@
 [ext_resource type="PackedScene" uid="uid://4l8w1kqotx7n" path="res://Survival kit/tent-canvas.glb" id="54_gdb40"]
 [ext_resource type="PackedScene" uid="uid://bfel783l27nhv" path="res://Survival kit/rock-c.glb" id="55_8h1yq"]
 [ext_resource type="PackedScene" uid="uid://24f8plo706k6" path="res://Survival kit/workbench-anvil.glb" id="56_fykug"]
+[ext_resource type="PackedScene" uid="uid://dwma44jpcy3xg" path="res://Prefabs/IslandPrefabs/CollisionPrefabs/platform_planks_2.tscn" id="56_via5u"]
+[ext_resource type="PackedScene" uid="uid://beh2vccufjxkv" path="res://Prefabs/BoatSmall.tscn" id="57_ac6pf"]
 [ext_resource type="PackedScene" uid="uid://d3kplanw8hh5t" path="res://Survival kit/patch-grass.glb" id="59_mplfx"]
 [ext_resource type="PackedScene" uid="uid://b4lntle0do8hv" path="res://Survival kit/campfire-stand.glb" id="61_xncey"]
 [ext_resource type="PackedScene" uid="uid://nu5ejbrlb4df" path="res://Survival kit/resource-stone.glb" id="63_nn00d"]
@@ -56,7 +58,7 @@
 [ext_resource type="PackedScene" uid="uid://b2khtav25gwht" path="res://Survival kit/fence-fortified.glb" id="87_dfq0k"]
 [ext_resource type="PackedScene" uid="uid://b5ta7gf48pdjw" path="res://Pirate Kit/Models/GLB format/rocks-sand-b.glb" id="88_sef48"]
 
-[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_im7ls"]
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_via5u"]
 dof_blur_far_enabled = true
 dof_blur_far_distance = 81.19
 dof_blur_far_transition = 300.0
@@ -105,14 +107,14 @@ sky = SubResource("Sky_nw33n")
 [node name="Node3D" type="Node3D" unique_id=1459119598]
 
 [node name="character-k2" parent="." unique_id=1456382612 instance=ExtResource("53_khphd")]
-transform = Transform3D(0.7080714, 0, -0.7061409, 0, 1, 0, 0.7061409, 0, 0.7080714, 6.902527, 1.4522929, 90.993004)
+transform = Transform3D(0.7083398, 0, -0.7058716, 0, 1, 0, 0.7058716, 0, 0.7083398, 6.902527, 1.4522929, 90.993004)
 min_pitch = -89.0
 
 [node name="Camera3D2" type="Camera3D" parent="." unique_id=847558446]
 physics_interpolation_mode = 2
-transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6521604, 1.4522929, 94.25226)
+transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6534, 1.4522929, 94.253494)
 top_level = true
-attributes = SubResource("CameraAttributesPractical_im7ls")
+attributes = SubResource("CameraAttributesPractical_via5u")
 
 [node name="PhantomCameraHost" type="Node" parent="Camera3D2" unique_id=761460892]
 process_priority = 300
@@ -123,7 +125,7 @@ metadata/_custom_type_script = "uid://bd046eokvcnu2"
 
 [node name="PlayerPhantomCamera3D2" parent="." unique_id=755888074 node_paths=PackedStringArray("follow_target") instance=ExtResource("4_via5u")]
 unique_name_in_owner = true
-transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6521604, 1.4522929, 94.25226)
+transform = Transform3D(0.9999992, 0, 0, 0, 0.9999964, 0, 0, 0, 0.9999964, 3.6534, 1.4522929, 94.253494)
 follow_target = NodePath("../character-k2")
 vertical_rotation_offset = 0.0
 align_transform_with_view = Callable()
@@ -178,7 +180,7 @@ transform = Transform3D(-0.16690344, 0, -0.47132066, 0, 0.4999999, 0, 0.47132066
 [node name="bottle-large2" parent="ship-medium3" unique_id=1091084029 instance=ExtResource("6_fpfj3")]
 transform = Transform3D(0.8333332, 0, 0, 0, 0.8333332, 0, 0, 0, 0.8333332, -0.5451269, 2.0234318, -2.113861)
 
-[node name="structure-platform-dock-small2" parent="." unique_id=867705868 instance=ExtResource("11_fpfj3")]
+[node name="structure-platform-dock-small2" parent="." unique_id=1939408831 instance=ExtResource("11_im7ls")]
 transform = Transform3D(1, 0, 0, 0, 0.978053, 0.2083562, 0, -0.2083562, 0.978053, 4.787409, -0.95464563, 12.4536915)
 
 [node name="ship-wreck2" parent="." unique_id=314704718 instance=ExtResource("12_sc1dx")]
@@ -196,14 +198,14 @@ transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, -1
 [node name="rocks-sand-a2" parent="." unique_id=840268054 instance=ExtResource("10_j4qnp")]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 4.6124125, -5.9604645e-07, 25.453394)
 
-[node name="tool-paddle2" parent="." unique_id=988636193 instance=ExtResource("13_c2ibq")]
+[node name="tool-paddle3" parent="." unique_id=2040850151 instance=ExtResource("17_a34eg")]
 transform = Transform3D(1, 0, 0, 0, -0.018856166, 0.9998222, 0, -0.9998222, -0.018856166, 2.4614887, 0, 14.995867)
 
 [node name="barrel2" parent="." unique_id=1685490232 instance=ExtResource("14_c2ibq")]
 transform = Transform3D(1, 0, 0, 0, -0.07819498, -0.9969381, 0, 0.9969381, -0.07819498, -0.43678916, 0.17178297, 8.582805)
 
 [node name="Island" parent="." unique_id=967295884 instance=ExtResource("16_38apo")]
-transform = Transform3D(1, 0, 0, 0, -0.07819498, -0.9969381, 0, 0.9969381, -0.07819498, -0.43678916, 0.17178297, 115.88428)
+transform = Transform3D(1, 0, 0, 0, -0.07819498, -0.9969381, 0, 0.9969381, -0.07819498, -0.43744528, 0.08466101, 115.88446)
 
 [node name="Forest Island" type="Node3D" parent="." unique_id=706634988]
 transform = Transform3D(2.7550945, 0, 3.022839, 0, 4.09, 0, -3.022839, 0, 2.7550945, 36.730568, -0.6575641, -72.924385)
@@ -620,3 +622,12 @@ transform = Transform3D(0.5910477, 0, -2.1754165, 0, 2.2542787, 0, 2.1754165, 0,
 
 [node name="rock-sand-a2" parent="Forest Island/Mini_island9" unique_id=1075138161 instance=ExtResource("64_oy6xi")]
 transform = Transform3D(-0.75267315, 0, -0.2547658, 0, 0.794621, 0, 0.2547658, 0, -0.75267315, 0.31298828, 0.11999203, -3.054514)
+
+[node name="tool-paddle2" parent="." unique_id=1895514340 instance=ExtResource("17_a34eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.024502, 3.3229232, 103.74487)
+
+[node name="platform-planks2" parent="." unique_id=843170777 instance=ExtResource("56_via5u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.691963, 0, 119.7542)
+
+[node name="boat-row-small2" parent="." unique_id=869907947 instance=ExtResource("57_ac6pf")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -20.798605, 0, 125.58687)

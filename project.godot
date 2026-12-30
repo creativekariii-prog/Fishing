@@ -37,6 +37,7 @@ folder_colors={
 "res://Pirate Kit/": "red",
 "res://Prefabs/": "pink",
 "res://Prefabs/IslandPrefabs/": "yellow",
+"res://Prefabs/IslandPrefabs/CollisionPrefabs/": "orange",
 "res://Prefabs/IslandPrefabs/Corals/": "blue",
 "res://Scripts/": "purple",
 "res://Survival kit/": "blue",
